@@ -1,63 +1,60 @@
 # Turbo.az — Selenium + Python Automation
 
 **Stack:** Python 3.10+, Selenium 4, pytest  
-**Pattern:** Page Object Model  
+**Pattern:** Page Object Model-style base page  
 **Scope:** Safe, read-only public-page smoke checks
 
-Independent portfolio exercise, not an official Turbo.az test suite. It does not log in, create accounts, post listings, contact sellers, submit forms, or change data.
+This is an independent portfolio exercise, not an official Turbo.az test suite. It does not log in, create accounts, post listings, contact sellers, submit forms, or change data.
 
 ## Setup
 
 ```bash
 python -m venv .venv
 # Windows:
-.venv\\Scripts\\activate
+.venv\Scripts\activate
 # macOS/Linux:
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## Run
+## Run tests
+
+From this directory:
 
 ```bash
 pytest -v
 ```
 
-Default target: `https://turbo.az/`. Use another permitted target with `BASE_URL` if needed. Set `HEADLESS=true` for headless mode. Selenium Manager resolves the browser driver automatically in typical Selenium 4 setups; compatible Chrome/Chromium is required.
+Default target: `https://turbo.az/`. To use another permitted target, set `BASE_URL`. Set `HEADLESS=true` for headless mode. Selenium Manager resolves the browser driver automatically in typical Selenium 4 setups; compatible Chrome/Chromium is required.
 
-## Structure
+## Project structure
 
 ```text
-pages/base_page.py
-tests/test_homepage.py
 conftest.py
+pages/
+  base_page.py
+tests/
+  test_homepage.py
 pytest.ini
 requirements.txt
 ```
 
-## Included checks
-- Public homepage navigation
-- Document ready state
-- Final URL remains on configured host
-- Non-empty document title
+## Automated checks currently defined
 
-The tests intentionally avoid guessed CSS selectors. Inspect the current UI manually and add verified stable locators before automating search and filters.
+The test module currently contains five checks:
 
-## Latest automated execution
+1. Homepage opens on the configured host.
+2. The homepage has a non-empty document title.
+3. The homepage body becomes visible.
+4. The homepage body contains visible text.
+5. The homepage contains links with destinations.
 
-**Date:** 2026-12-02  
-**Platform:** GitHub Actions — Ubuntu (Linux)  
-**Python:** 3.12.16  
-**pytest:** 8.4.2  
-**Mode:** Headless
+These are basic smoke checks. They do not validate search, filters, listing details, or business rules. The tests intentionally avoid guessed CSS selectors; inspect the current UI and add verified stable locators before automating interactive features.
 
-| Test | Result |
-|---|---|
-| `test_homepage_opens_on_configured_host` | Passed |
-| `test_homepage_has_document_title` | Passed |
+## Continuous integration
 
-**Summary:** 2 passed, 0 failed, 16.63 seconds.
+GitHub Actions is configured in [selenium-tests.yml](../../.github/workflows/selenium-tests.yml). It runs pytest on pushes affecting this project and supports manual execution through the Actions tab.
 
-See the [detailed execution report](TEST_EXECUTION.md) and [GitHub Actions runs](https://github.com/Elvins-Note/turbo-az-qa-portfolio/actions).
+An earlier CI run recorded **2 passed** before the test module was expanded to five checks. The current five-test suite needs a fresh workflow run before a five-test CI result can be claimed. See [TEST_EXECUTION.md](TEST_EXECUTION.md) for the status.
 
-A passing smoke test confirms only the checks listed above in this CI run; it does not prove all website features work. Website markup, redirects and access rules may change. No performance, security or load testing is included.
+A passing smoke test confirms only the checks listed above in that run. It does not prove that all website features work. Website markup, redirects, and access rules may change. No performance, security, or load testing is included.
