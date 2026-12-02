@@ -51,7 +51,7 @@ The objective is to demonstrate a structured manual testing approach by checking
 | TC-005 | Open a public vehicle listing | The listing page displays the available vehicle information. | User-confirmed: a public vehicle listing opened successfully. No additional observations reported. | Passed |
 | TC-006 | Use browser Back from a listing | The browser returns to the previous results or page. | User-confirmed: browser Back returned to the previous page successfully. No additional observations reported. | Passed |
 | TC-007 | Check responsive layout | Main content and controls remain usable at the tested viewport sizes. | User-confirmed: the website layout remained usable in the tested mobile viewport. No additional observations reported. | Passed |
-| TC-008 | Submit search with no criteria, if available | The page handles an empty search clearly and does not show a confusing error. | Not recorded yet. | Not Run |
+| TC-008 | Submit search with no criteria, if available | The page handles an empty search clearly and does not show a confusing error. | User-confirmed: submitting the search without selecting any criteria was handled successfully. No additional observations reported. | Passed |
 | TC-009 | Enter a minimum price greater than the maximum price | The interface prevents or clearly handles the invalid price range; it must not silently present it as a valid range. | Not recorded yet. | Not Run |
 | TC-010 | Enter non-numeric text in a price field, if accepted by the control | Invalid input is rejected or clearly validated; the page does not crash. | Not recorded yet. | Not Run |
 | TC-011 | Apply a filter combination that returns no listings | A clear no-results state is displayed, without a broken page or misleading results. | Not recorded yet. | Not Run |
@@ -76,10 +76,10 @@ No verified defects are recorded in this report at this time.
 | Metric | Count |
 |---|---:|
 | Total planned test cases | 12 |
-| Passed | 7 |
+| Passed | 8 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 5 |
+| Not Run | 4 |
 | Verified defects | 0 |
 
 Counts will be updated after each test is executed. A test will not be marked as Passed or Failed without an observed result.
