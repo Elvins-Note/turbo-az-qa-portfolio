@@ -43,4 +43,21 @@ requirements.txt
 
 The tests intentionally avoid guessed CSS selectors. Inspect the current UI manually and add verified stable locators before automating search and filters.
 
-Website markup, redirects and access rules may change. A passing smoke test does not prove all features work. No performance, security or load testing is included.
+## Latest automated execution
+
+**Date:** 2026-12-02  
+**Platform:** GitHub Actions — Ubuntu (Linux)  
+**Python:** 3.12.16  
+**pytest:** 8.4.2  
+**Mode:** Headless
+
+| Test | Result |
+|---|---|
+| `test_homepage_opens_on_configured_host` | Passed |
+| `test_homepage_has_document_title` | Passed |
+
+**Summary:** 2 passed, 0 failed, 16.63 seconds.
+
+See the [detailed execution report](TEST_EXECUTION.md) and [GitHub Actions runs](https://github.com/Elvins-Note/turbo-az-qa-portfolio/actions).
+
+A passing smoke test confirms only the checks listed above in this CI run; it does not prove all website features work. Website markup, redirects and access rules may change. No performance, security or load testing is included.
