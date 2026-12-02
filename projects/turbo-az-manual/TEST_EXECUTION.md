@@ -49,7 +49,7 @@ The objective is to demonstrate a structured manual testing approach by checking
 | TC-003 | Inspect the search area | Search controls are visible and understandable. | User-confirmed: the search area and its visible controls were clear and accessible. No additional observations reported. | Passed |
 | TC-004 | Select a visible filter | The selected value is displayed in the relevant control. | User-confirmed: a vehicle make filter was selected successfully and the selected value appeared in the corresponding field. No additional observations reported. | Passed |
 | TC-005 | Open a public vehicle listing | The listing page displays the available vehicle information. | User-confirmed: a public vehicle listing opened successfully. No additional observations reported. | Passed |
-| TC-006 | Use browser Back from a listing | The browser returns to the previous results or page. | Not recorded yet. | Not Run |
+| TC-006 | Use browser Back from a listing | The browser returns to the previous results or page. | User-confirmed: browser Back returned to the previous page successfully. No additional observations reported. | Passed |
 | TC-007 | Check responsive layout | Main content and controls remain usable at the tested viewport sizes. | Not recorded yet. | Not Run |
 | TC-008 | Submit search with no criteria, if available | The page handles an empty search clearly and does not show a confusing error. | Not recorded yet. | Not Run |
 | TC-009 | Enter a minimum price greater than the maximum price | The interface prevents or clearly handles the invalid price range; it must not silently present it as a valid range. | Not recorded yet. | Not Run |
@@ -76,10 +76,10 @@ No verified defects are recorded in this report at this time.
 | Metric | Count |
 |---|---:|
 | Total planned test cases | 12 |
-| Passed | 5 |
+| Passed | 6 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 7 |
+| Not Run | 6 |
 | Verified defects | 0 |
 
 Counts will be updated after each test is executed. A test will not be marked as Passed or Failed without an observed result.
