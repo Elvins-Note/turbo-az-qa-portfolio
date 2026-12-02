@@ -54,7 +54,7 @@ The objective is to demonstrate a structured manual testing approach by checking
 | TC-008 | Submit search with no criteria, if available | The page handles an empty search clearly and does not show a confusing error. | User-confirmed: submitting the search without selecting any criteria was handled successfully. No additional observations reported. | Passed |
 | TC-009 | Enter a minimum price greater than the maximum price | The interface prevents or clearly handles the invalid price range; it must not silently present it as a valid range. | User-confirmed: the invalid minimum/maximum price range was handled as expected. No additional observations reported. | Passed |
 | TC-010 | Enter non-numeric text in a price field, if accepted by the control | Invalid input is rejected or clearly validated; the page does not crash. | User-confirmed: non-numeric price input was handled as expected. No additional observations reported. | Passed |
-| TC-011 | Apply a filter combination that returns no listings | A clear no-results state is displayed, without a broken page or misleading results. | Not recorded yet. | Not Run |
+| TC-011 | Apply a filter combination that returns no listings | A clear no-results state is displayed, without a broken page or misleading results. | User-confirmed: the no-results filter combination was handled as expected. No additional observations reported. | Passed |
 | TC-012 | Clear or reset selected search filters, if the control is available | Selected filter values are cleared and the search form returns to its default state. | Not recorded yet. | Not Run |
 
 ## 5. Defect reporting
@@ -76,10 +76,10 @@ No verified defects are recorded in this report at this time.
 | Metric | Count |
 |---|---:|
 | Total planned test cases | 12 |
-| Passed | 10 |
+| Passed | 11 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 2 |
+| Not Run | 1 |
 | Verified defects | 0 |
 
 Counts will be updated after each test is executed. A test will not be marked as Passed or Failed without an observed result.
