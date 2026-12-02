@@ -1,50 +1,86 @@
 # Turbo.az — Manual QA Portfolio Exercise
 
-**Independent learning exercise — not an official audit.**
+**Project type:** Independent manual testing practice  
+**Application:** [https://turbo.az/](https://turbo.az/)  
+**Execution details:** See the [Test Execution Report](TEST_EXECUTION.md).
 
-## Scope
-- Public homepage availability and rendering
+> This is an independent portfolio exercise. It is not an official Turbo.az audit and does not imply employment, endorsement, or authorization by Turbo.az.
+
+## Project Objective
+
+The purpose of this project is to demonstrate a structured manual testing approach: identifying test scenarios, defining expected results, documenting observations, and reporting reproducible defects.
+
+## Scope of Testing
+
+The planned checks focus on publicly accessible website functionality:
+
+- Homepage availability and page rendering
+- Main navigation
 - Search area and visible filter controls
 - Public vehicle listing navigation and details
-- Responsive layout observations
+- Browser Back navigation
+- Basic responsive layout
+- Empty-search behaviour, where available
 
-## Out of scope
-Login, registration, posting/editing listings, messaging sellers, payments, load testing, security scanning, scraping or bulk collection.
+## Out of Scope
 
-## Sample test cases
+The following activities are intentionally excluded:
 
-| ID | Scenario | Steps | Expected result | Type |
-|---|---|---|---|---|
-| TC-001 | Homepage opens | Open public homepage | Page renders without browser error | Smoke |
-| TC-002 | Main navigation | Select a visible navigation link | Corresponding page/section opens | Functional |
-| TC-003 | Search area | Inspect search area | Search controls are visible and labelled | UI |
-| TC-004 | Filter selection | Select a filter value without submitting a listing | Selected value is reflected in the control | Functional |
-| TC-005 | Listing details | Open a public vehicle listing | Listing page displays vehicle information | Functional |
-| TC-006 | Browser back | Open a listing, then use Back | Previous page is restored | Navigation |
-| TC-007 | Responsive layout | Inspect desktop and mobile viewports | Main content remains usable | Responsive |
-| TC-008 | Empty search | Use empty search if supported | Empty state is handled clearly | Negative |
+- Login and registration
+- Creating, editing, or submitting vehicle listings
+- Messaging or contacting sellers
+- Payments or other transactions
+- Load or stress testing
+- Security scanning or penetration testing
+- Scraping or bulk data collection
 
-## Bug report template
-- **Title:** [Page/feature] concise description
-- **Environment:** Browser/version, OS, viewport
-- **Preconditions:** Required page/state
-- **Steps:** Numbered reproducible steps
-- **Expected:** ...
-- **Actual:** ...
-- **Severity/Priority:** Assess from impact
-- **Evidence:** Genuine screenshot/recording
+## Sample Test Cases
+
+| ID | Test scenario | Expected result | Test type |
+|---|---|---|---|
+| TC-001 | Open the homepage | The homepage loads without a browser error and the main content is visible. | Smoke |
+| TC-002 | Use a main navigation link | The selected link opens the relevant page or section. | Functional |
+| TC-003 | Inspect the search area | Search controls are visible and understandable. | UI |
+| TC-004 | Select a visible filter | The selected value is displayed in the relevant control. | Functional |
+| TC-005 | Open a public vehicle listing | The listing page displays the available vehicle information. | Functional |
+| TC-006 | Use browser Back from a listing | The browser returns to the previous results or page. | Navigation |
+| TC-007 | Check responsive layout | Main content and controls remain usable at the tested viewport sizes. | Responsive |
+| TC-008 | Check empty-search behaviour, if available | The page handles an empty search clearly. | Negative |
+
+Detailed steps, actual results, and execution statuses are tracked in the [Test Execution Report](TEST_EXECUTION.md). Tests remain **Not Run** until they have actually been executed and their outcomes recorded.
+
+## Bug Report Template
+
+When a reproducible issue is observed, document it using the following structure:
+
+- **Title:** A short description of the issue
+- **Environment:** Browser and version, operating system, viewport
+- **Preconditions:** Required page or state before testing
+- **Steps to Reproduce:** Clear, numbered steps
+- **Expected Result:** What should happen
+- **Actual Result:** What happened during the test
+- **Severity / Priority:** Based on user impact and urgency
+- **Evidence:** Genuine screenshot or recording
 - **Status:** New / Open / Fixed / Retest
 
-## Illustrative examples — not verified defects
+## Illustrative Examples — Not Verified Defects
 
-### BR-001 — Filter selection is not retained
-Steps: select a filter, open a listing, return to results.
-Expected: selected filter remains if the product design promises state retention.
-Actual: record only if observed.
+The examples below explain how a defect report might be structured. They are **not confirmed issues** and must not be treated as actual findings.
 
-### BR-002 — Listing image does not load
-Steps: open a public listing and observe the image area.
-Expected: image loads or a clear fallback appears.
-Actual: record only if observed.
+### BR-001 — Filter Selection Is Not Retained
 
-Never present illustrative examples as real bugs. Replace them with genuine observations and evidence before reporting.
+- **Scenario:** Select a filter, open a listing, and return to the results page.
+- **Expected result:** The selected filter remains applied if state retention is part of the intended design.
+- **Actual result:** To be recorded only if this behaviour is observed.
+
+### BR-002 — Listing Image Does Not Load
+
+- **Scenario:** Open a public vehicle listing and inspect the image area.
+- **Expected result:** The image loads, or a clear fallback is displayed.
+- **Actual result:** To be recorded only if this behaviour is observed.
+
+## Test Evidence and Reporting
+
+Only personally observed results should be marked as Passed or Failed. Screenshots and other evidence should be added only after the corresponding test has been executed.
+
+See [TEST_EXECUTION.md](TEST_EXECUTION.md) for the test execution log and current status summary.
