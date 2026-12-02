@@ -12,7 +12,7 @@ The purpose of this project is to demonstrate a structured manual testing approa
 
 ## Scope of Testing
 
-The planned checks focus on publicly accessible website functionality:
+The checks focused on publicly accessible website functionality:
 
 - Homepage availability and page rendering
 - Main navigation
@@ -22,10 +22,11 @@ The planned checks focus on publicly accessible website functionality:
 - Basic responsive layout
 - Empty-search behaviour
 - Negative validation and no-results scenarios using public search controls
+- Clearing or resetting selected search filters
 
 ## Out of Scope
 
-The following activities are intentionally excluded:
+The following activities were intentionally excluded:
 
 - Login and registration
 - Creating, editing, or submitting vehicle listings
@@ -35,24 +36,35 @@ The following activities are intentionally excluded:
 - Security scanning or penetration testing
 - Scraping or bulk data collection
 
-## Sample Test Cases
+## Test Cases
 
-| ID | Test scenario | Expected result | Test type |
-|---|---|---|---|
-| TC-001 | Open the homepage | The homepage loads without a browser error and the main content is visible. | Smoke |
-| TC-002 | Use a main navigation link | The selected link opens the relevant page or section. | Functional |
-| TC-003 | Inspect the search area | Search controls are visible and understandable. | UI |
-| TC-004 | Select a visible filter | The selected value is displayed in the relevant control. | Functional |
-| TC-005 | Open a public vehicle listing | The listing page displays the available vehicle information. | Functional |
-| TC-006 | Use browser Back from a listing | The browser returns to the previous results or page. | Navigation |
-| TC-007 | Check responsive layout | Main content and controls remain usable at the tested viewport sizes. | Responsive |
-| TC-008 | Submit search with no criteria, if available | The page handles an empty search clearly and does not show a confusing error. | Negative |
-| TC-009 | Enter a minimum price greater than the maximum price | The interface prevents or clearly handles the invalid price range; it must not silently present it as a valid range. | Negative |
-| TC-010 | Enter non-numeric text in a price field, if accepted by the control | Invalid input is rejected or clearly validated; the page does not crash. | Negative |
-| TC-011 | Apply a combination of filters that returns no listings | A clear no-results state is displayed, without a broken page or misleading results. | Negative |
-| TC-012 | Clear or reset selected search filters, if the control is available | Selected filter values are cleared and the search form returns to its default state. | Negative |
+| ID | Test scenario | Expected result | Test type | Execution status |
+|---|---|---|---|---|
+| TC-001 | Open the homepage | The homepage loads without a browser error and the main content is visible. | Smoke | Passed |
+| TC-002 | Use a main navigation link | The selected link opens the relevant page or section. | Functional | Passed |
+| TC-003 | Inspect the search area | Search controls are visible and understandable. | UI | Passed |
+| TC-004 | Select a visible filter | The selected value is displayed in the relevant control. | Functional | Passed |
+| TC-005 | Open a public vehicle listing | The listing page displays the available vehicle information. | Functional | Passed |
+| TC-006 | Use browser Back from a listing | The browser returns to the previous results or page. | Navigation | Passed |
+| TC-007 | Check responsive layout | Main content and controls remain usable at the tested viewport sizes. | Responsive | Passed |
+| TC-008 | Submit search with no criteria, if available | The page handles an empty search clearly and does not show a confusing error. | Negative | Passed |
+| TC-009 | Enter a minimum price greater than the maximum price | The interface prevents or clearly handles the invalid price range; it must not silently present it as a valid range. | Negative | Passed |
+| TC-010 | Enter non-numeric text in a price field, if accepted by the control | Invalid input is rejected or clearly validated; the page does not crash. | Negative | Passed |
+| TC-011 | Apply a combination of filters that returns no listings | A clear no-results state is displayed, without a broken page or misleading results. | Negative | Passed |
+| TC-012 | Clear or reset selected search filters, if the control is available | Selected filter values are cleared and the search form returns to its default state. | Negative | Passed |
 
-Detailed steps, actual results, and execution statuses are tracked in the [Test Execution Report](TEST_EXECUTION.md). Tests remain **Not Run** until they have actually been executed and their outcomes recorded.
+## Execution Summary
+
+| Metric | Result |
+|---|---:|
+| Planned test cases | 12 |
+| Passed | 12 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Run | 0 |
+| Verified defects | 0 |
+
+All 12 planned test cases were executed. The statuses and user-confirmed observations are documented in the [Test Execution Report](TEST_EXECUTION.md).
 
 ## Bug Report Template
 
@@ -88,4 +100,4 @@ The examples below explain how a defect report might be structured. They are **n
 
 Only personally observed results should be marked as Passed or Failed. Screenshots and other evidence should be added only after the corresponding test has been executed.
 
-See [TEST_EXECUTION.md](TEST_EXECUTION.md) for the test execution log and current status summary.
+See [TEST_EXECUTION.md](TEST_EXECUTION.md) for the detailed execution log, user-confirmed actual results, and test environment information.
