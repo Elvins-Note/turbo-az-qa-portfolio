@@ -2,14 +2,35 @@
 
 **QA Engineer | Manual Testing | API Testing | Python + Selenium**
 
-Independent learning and portfolio exercises. Turbo.az examples are not affiliated with Turbo.az and do not imply employment, authorization, or an official audit.
+Welcome to my QA Engineering portfolio. This repository contains independent practice projects demonstrating my approach to test planning, test case design, defect documentation, API validation, and browser automation.
 
-## Projects
-- [Turbo.az Manual QA](projects/turbo-az-manual/README.md)
-- [Turbo.az Selenium + Python](projects/turbo-az-selenium/README.md)
-- [API Testing](projects/api-testing/README.md)
+## Portfolio Projects
 
-## Skills demonstrated
-Manual testing, test design, bug reporting, Python, Selenium WebDriver, pytest, Page Object Model, API testing concepts and response validation.
+### 1. [Turbo.az — Manual QA](projects/turbo-az-manual/README.md)
+A structured manual testing exercise covering selected public website flows. Includes test scenarios, expected results, a bug report template, and scope limitations.
 
-Only safe, read-only public-page checks are included. No login, account creation, listing submission, messaging sellers, scraping, or state-changing actions.
+### 2. [Turbo.az — Selenium + Python](projects/turbo-az-selenium/README.md)
+A small browser automation project using Python, Selenium WebDriver, and pytest. It demonstrates a maintainable test structure and basic read-only smoke checks.
+
+### 3. [API Testing](projects/api-testing/README.md)
+A practical introduction to API response validation using Postman, including example assertions for HTTP status, JSON response format, and response time.
+
+## Skills Demonstrated
+
+- Manual testing and test design
+- Functional, smoke, regression, and UI testing concepts
+- Test cases and reproducible bug reports
+- API testing with Postman
+- Python, Selenium WebDriver, and pytest
+- Page Object Model (POM)
+- Basic SQL and web technologies
+
+## Important Project Note
+
+These are independent learning and portfolio exercises. Turbo.az is not affiliated with this work. The projects do not claim employment, endorsement, authorization, or an official audit.
+
+Only safe, read-only checks of publicly accessible pages are considered. No account creation, login, listing submission or editing, seller messaging, scraping, load testing, or security testing is performed.
+
+## Contact
+
+- GitHub: [Elvins-Note](https://github.com/Elvins-Note)
