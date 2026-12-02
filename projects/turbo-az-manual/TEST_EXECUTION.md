@@ -3,7 +3,7 @@
 **Project:** Independent QA portfolio exercise  
 **Application under test:** https://turbo.az/  
 **Testing type:** Manual, read-only public website checks  
-**Report status:** In progress
+**Report status:** Completed
 
 > This is an independent portfolio exercise. It is not an official Turbo.az audit and does not imply employment, endorsement, or authorization by Turbo.az. Only publicly accessible pages are considered. No accounts are created, no listings are submitted or edited, and no sellers are contacted.
 
@@ -55,7 +55,7 @@ The objective is to demonstrate a structured manual testing approach by checking
 | TC-009 | Enter a minimum price greater than the maximum price | The interface prevents or clearly handles the invalid price range; it must not silently present it as a valid range. | User-confirmed: the invalid minimum/maximum price range was handled as expected. No additional observations reported. | Passed |
 | TC-010 | Enter non-numeric text in a price field, if accepted by the control | Invalid input is rejected or clearly validated; the page does not crash. | User-confirmed: non-numeric price input was handled as expected. No additional observations reported. | Passed |
 | TC-011 | Apply a filter combination that returns no listings | A clear no-results state is displayed, without a broken page or misleading results. | User-confirmed: the no-results filter combination was handled as expected. No additional observations reported. | Passed |
-| TC-012 | Clear or reset selected search filters, if the control is available | Selected filter values are cleared and the search form returns to its default state. | Not recorded yet. | Not Run |
+| TC-012 | Clear or reset selected search filters, if the control is available | Selected filter values are cleared and the search form returns to its default state. | User-confirmed: selected search filters were cleared as expected. No additional observations reported. | Passed |
 
 ## 5. Defect reporting
 
@@ -69,20 +69,20 @@ A defect will be reported only after it has been observed and can be reproduced.
 - Severity and priority
 - Screenshot or other genuine evidence
 
-No verified defects are recorded in this report at this time.
+No verified defects were identified during these 12 user-confirmed test cases.
 
 ## 6. Execution summary
 
 | Metric | Count |
 |---|---:|
 | Total planned test cases | 12 |
-| Passed | 11 |
+| Passed | 12 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 1 |
+| Not Run | 0 |
 | Verified defects | 0 |
 
-Counts will be updated after each test is executed. A test will not be marked as Passed or Failed without an observed result.
+All 12 planned test cases have been executed and recorded based on user-confirmed observations.
 
 ## 7. Limitations
 
