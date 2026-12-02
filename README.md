@@ -2,42 +2,49 @@
 
 **QA Engineer | Manual Testing | API Testing | Python + Selenium**
 
-Welcome to my QA Engineering portfolio. This repository contains independent practice projects demonstrating my approach to test planning, test case design, defect documentation, API validation, and browser automation.
+Welcome to my QA portfolio. This repository contains independent practice projects that demonstrate test design, manual test execution, defect documentation, API response validation, and basic browser automation.
 
-## Portfolio Projects
+## Portfolio projects
 
 ### 1. [Turbo.az — Manual QA](projects/turbo-az-manual/README.md)
-A completed manual testing exercise covering 12 user-executed test cases across selected public website flows.
+An independent, read-only manual testing exercise covering 12 user-confirmed test cases across selected public website flows.
 
-- **Execution result:** 12 Passed / 12 Executed
-- **Failed:** 0
-- **Blocked:** 0
+- **Recorded execution:** 12 passed / 12 executed
+- **Failed / blocked:** 0 / 0
 - **Verified defects:** 0
-- Includes test scenarios, expected and actual results, a test execution report, and a bug report template.
-
-[View the detailed Test Execution Report](projects/turbo-az-manual/TEST_EXECUTION.md).
+- Includes test cases, expected and actual results, execution summary, and a bug-report template.
+- [Read the detailed test execution report](projects/turbo-az-manual/TEST_EXECUTION.md).
 
 ### 2. [Turbo.az — Selenium + Python](projects/turbo-az-selenium/README.md)
-A small browser automation project using Python, Selenium WebDriver, and pytest. It demonstrates a maintainable test structure and basic read-only smoke checks.
+A small Selenium WebDriver and pytest project using a Page Object Model-style base page.
 
-### 3. [API Testing](projects/api-testing/README.md)
-A practical introduction to API response validation using Postman, including example assertions for HTTP status, JSON response format, and response time.
+- Five automated smoke checks are currently defined.
+- GitHub Actions runs the test suite on relevant pushes and can also be started manually.
+- [Read the automation execution notes](projects/turbo-az-selenium/TEST_EXECUTION.md).
 
-## Skills Demonstrated
+### 3. [API Testing with Postman](projects/api-testing/README.md)
+A starter API testing exercise using the public JSONPlaceholder demo API.
 
-- Manual testing and test design
-- Functional, smoke, regression, and UI testing concepts
-- Test cases and reproducible bug reports
+- Includes an importable Postman collection with safe GET requests.
+- Contains response status, JSON structure, and data validation examples.
+- Execution results must be recorded only after running the collection.
+
+## Skills demonstrated
+
+- Manual and functional testing
+- Smoke and negative testing
+- Test case design and execution reporting
+- Defect documentation
 - API testing with Postman
 - Python, Selenium WebDriver, and pytest
-- Page Object Model (POM)
-- Basic SQL and web technologies
+- Basic Page Object Model structure
+- Git and GitHub
 
-## Important Project Note
+## Project scope and limitations
 
 These are independent learning and portfolio exercises. Turbo.az is not affiliated with this work. The projects do not claim employment, endorsement, authorization, or an official audit.
 
-Only safe, read-only checks of publicly accessible pages are considered. No account creation, login, listing submission or editing, seller messaging, scraping, load testing, or security testing is performed.
+Only safe checks of publicly accessible pages and non-destructive demo API requests are included. No account creation, login, listing submission or editing, seller messaging, destructive API requests, scraping, load testing, or security testing is performed.
 
 ## Contact
 
