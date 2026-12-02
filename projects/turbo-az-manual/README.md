@@ -20,7 +20,8 @@ The planned checks focus on publicly accessible website functionality:
 - Public vehicle listing navigation and details
 - Browser Back navigation
 - Basic responsive layout
-- Empty-search behaviour, where available
+- Empty-search behaviour
+- Negative validation and no-results scenarios using public search controls
 
 ## Out of Scope
 
@@ -45,7 +46,11 @@ The following activities are intentionally excluded:
 | TC-005 | Open a public vehicle listing | The listing page displays the available vehicle information. | Functional |
 | TC-006 | Use browser Back from a listing | The browser returns to the previous results or page. | Navigation |
 | TC-007 | Check responsive layout | Main content and controls remain usable at the tested viewport sizes. | Responsive |
-| TC-008 | Check empty-search behaviour, if available | The page handles an empty search clearly. | Negative |
+| TC-008 | Submit search with no criteria, if available | The page handles an empty search clearly and does not show a confusing error. | Negative |
+| TC-009 | Enter a minimum price greater than the maximum price | The interface prevents or clearly handles the invalid price range; it must not silently present it as a valid range. | Negative |
+| TC-010 | Enter non-numeric text in a price field, if accepted by the control | Invalid input is rejected or clearly validated; the page does not crash. | Negative |
+| TC-011 | Apply a combination of filters that returns no listings | A clear no-results state is displayed, without a broken page or misleading results. | Negative |
+| TC-012 | Clear or reset selected search filters, if the control is available | Selected filter values are cleared and the search form returns to its default state. | Negative |
 
 Detailed steps, actual results, and execution statuses are tracked in the [Test Execution Report](TEST_EXECUTION.md). Tests remain **Not Run** until they have actually been executed and their outcomes recorded.
 
