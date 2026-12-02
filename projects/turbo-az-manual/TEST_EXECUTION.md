@@ -44,7 +44,7 @@ The objective is to demonstrate a structured manual testing approach by checking
 | Test ID | Scenario | Expected result | Actual result | Status |
 |---|---|---|---|---|
 | TC-001 | Open the homepage | Homepage loads without a browser error and the main content is visible. | User-confirmed: the homepage opened successfully. No additional observations reported. | Passed |
-| TC-002 | Use a main navigation link | The selected link opens the relevant page or section. | Not recorded yet. | Not Run |
+| TC-002 | Use a main navigation link | The selected link opens the relevant page or section. | User-confirmed: the selected main navigation link opened the corresponding page successfully. No additional observations reported. | Passed |
 | TC-003 | Inspect the search area | Search controls are visible and understandable. | Not recorded yet. | Not Run |
 | TC-004 | Select a visible filter | The selected value is displayed in the relevant control. | Not recorded yet. | Not Run |
 | TC-005 | Open a public vehicle listing | The listing page displays the available vehicle information. | Not recorded yet. | Not Run |
@@ -71,10 +71,10 @@ No verified defects are recorded in this report at this time.
 | Metric | Count |
 |---|---:|
 | Total planned test cases | 8 |
-| Passed | 1 |
+| Passed | 2 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 7 |
+| Not Run | 6 |
 | Verified defects | 0 |
 
 Counts will be updated after each test is executed. A test will not be marked as Passed or Failed without an observed result.
