@@ -7,7 +7,15 @@ Welcome to my QA Engineering portfolio. This repository contains independent pra
 ## Portfolio Projects
 
 ### 1. [Turbo.az — Manual QA](projects/turbo-az-manual/README.md)
-A structured manual testing exercise covering selected public website flows. Includes test scenarios, expected results, a bug report template, and scope limitations.
+A completed manual testing exercise covering 12 user-executed test cases across selected public website flows.
+
+- **Execution result:** 12 Passed / 12 Executed
+- **Failed:** 0
+- **Blocked:** 0
+- **Verified defects:** 0
+- Includes test scenarios, expected and actual results, a test execution report, and a bug report template.
+
+[View the detailed Test Execution Report](projects/turbo-az-manual/TEST_EXECUTION.md).
 
 ### 2. [Turbo.az — Selenium + Python](projects/turbo-az-selenium/README.md)
 A small browser automation project using Python, Selenium WebDriver, and pytest. It demonstrates a maintainable test structure and basic read-only smoke checks.
