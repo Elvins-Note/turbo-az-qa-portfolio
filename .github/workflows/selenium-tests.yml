@@ -1,0 +1,41 @@
+name: Selenium Smoke Tests
+
+on:
+  push:
+    paths:
+      - "projects/turbo-az-selenium/**"
+      - ".github/workflows/selenium-tests.yml"
+  workflow_dispatch:
+
+jobs:
+  selenium-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/turbo-az-selenium
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Selenium tests
+        run: pytest -v --junitxml=selenium-test-results.xml
+        env:
+          HEADLESS: "true"
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: selenium-test-results
+          path: projects/turbo-az-selenium/selenium-test-results.xml
+          if-no-files-found: ignore
