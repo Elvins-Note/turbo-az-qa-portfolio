@@ -57,6 +57,8 @@ pm.test("Response contains a post title", function () {
 - Does not test authentication, authorization, destructive operations, rate limits, or production systems.
 - Results reflect this practice run against JSONPlaceholder; they are not a guarantee of production API behavior.
 
-## Next improvement
+## Postman execution evidence
 
-Add genuine screenshots of the Postman test results to document the execution evidence in this portfolio.
+### Get post by ID
+
+![Postman — Get post by ID test results](01-get-post-by-id.png)
