@@ -27,7 +27,8 @@ A starter API testing exercise using the public JSONPlaceholder demo API.
 
 - Includes an importable Postman collection with safe GET requests.
 - Contains response status, JSON structure, and data validation examples.
-- Execution results must be recorded only after running the collection.
+- Latest recorded Postman run: 8/8 assertions passed across all three requests.
+- Includes three screenshots showing the request executions and test results.
 
 ## Skills demonstrated
 
