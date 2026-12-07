@@ -59,6 +59,10 @@ pm.test("Response contains a post title", function () {
 
 ## Postman execution evidence
 
-### Get post by ID
+The following screenshots show the Postman request executions and their test results.
 
-![Postman — Get post by ID test results](01-get-post-by-id.png)
+![Postman execution screenshot 1](12.png)
+
+![Postman execution screenshot 2](13.png)
+
+![Postman execution screenshot 3](14.png)
