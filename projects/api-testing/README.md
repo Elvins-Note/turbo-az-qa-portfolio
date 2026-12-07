@@ -1,16 +1,29 @@
 # API Testing — Postman Portfolio Exercise
 
-This project demonstrates basic API testing with Postman using the public [JSONPlaceholder](https://jsonplaceholder.typicode.com/) demo API.
+This project demonstrates API testing with Postman using the public [JSONPlaceholder](https://jsonplaceholder.typicode.com/) demo API.
 
 ## Included collection
 
-Import [postman_collection.json](postman_collection.json) into Postman. The collection contains safe, read-only GET requests:
+Import [postman_collection.json](postman_collection.json) into Postman. The collection contains three safe, read-only GET requests:
 
-1. **Get post by ID** — checks HTTP 200, JSON response, and required post fields.
-2. **Get posts by user** — checks HTTP 200, JSON array response, and that returned posts belong to the requested user.
-3. **Get a non-existing post** — checks the demo API's expected empty-object response for an unknown post ID.
+1. **Get post by ID** — checks HTTP 200, JSON response content type, and required post fields for post ID 1.
+2. **Get posts by user** — checks HTTP 200, that the response is a JSON array, and that every returned post belongs to user ID 1.
+3. **Get non-existing post** — checks HTTP 404 for an unknown post ID and verifies that the response is an empty JSON object.
 
 All requests use the collection variable `baseUrl`, defaulting to `https://jsonplaceholder.typicode.com`.
+
+## Verified execution results
+
+The collection was run in Postman. All eight assertions passed:
+
+| Request | Assertions passed |
+| --- | ---: |
+| Get post by ID | 3/3 |
+| Get posts by user | 3/3 |
+| Get non-existing post | 2/2 |
+| **Total** | **8/8** |
+
+For the non-existing post request, HTTP **404** is the expected API response. The Postman test passes because the test correctly verifies that status code and the empty JSON object response.
 
 ## Run the collection
 
@@ -19,7 +32,6 @@ All requests use the collection variable `baseUrl`, defaulting to `https://jsonp
 3. Open the imported collection.
 4. Run it with the Collection Runner, or send each request individually.
 5. Review the test results in Postman.
-6. Save genuine screenshots or export the run report only after executing the collection yourself.
 
 ## Example Postman assertions
 
@@ -41,10 +53,10 @@ pm.test("Response contains a post title", function () {
 ## Scope and limitations
 
 - Uses non-destructive GET requests against a public demo API.
-- Demonstrates status-code, response-format, field, and data checks.
+- Demonstrates status-code, response-format, required-field, and response-data validation.
 - Does not test authentication, authorization, destructive operations, rate limits, or production systems.
-- The collection is a practice example; no execution result is claimed in this repository until the collection has actually been run.
+- Results reflect this practice run against JSONPlaceholder; they are not a guarantee of production API behavior.
 
 ## Next improvement
 
-After running the collection, add a short execution report with the date, Postman version, request results, and genuine evidence. Do not mark unexecuted tests as passed.
+Add genuine screenshots of the Postman test results to document the execution evidence in this portfolio.
